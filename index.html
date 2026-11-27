@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>City Rental House Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">
+            City Rental House Finder
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.php">Login</a>
+            <a href="register.php">Register</a>
+            <a href="add_house.php">Add House</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home">
+
+        <h1>Find Your Perfect Rental House</h1>
+
+        <p>
+            Search for affordable rental houses
+            in your favourite city.
+        </p>
+
+        <!-- Search Form -->
+        <form action="search.php" method="GET">
+
+            <input
+                type="text"
+                name="city"
+                placeholder="Enter city name"
+                required
+            >
+
+            <select name="house_type">
+                <option value="">Select House Type</option>
+                <option value="1 BHK">1 BHK</option>
+                <option value="2 BHK">2 BHK</option>
+                <option value="3 BHK">3 BHK</option>
+            </select>
+
+            <input
+                type="number"
+                name="max_rent"
+                placeholder="Maximum Rent"
+                min="1"
+            >
+
+            <button type="submit">
+                Search Houses
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+
+        <h2>About Our Project</h2>
+
+        <p>
+            City Rental House Finder is an online platform
+            that helps people find rental houses in different
+            cities. Users can search for houses according to
+            their preferred city, location, house type and rent.
+        </p>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+
+        <h2>Our Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-box">
+                <h3>Easy Search</h3>
+                <p>Find rental houses in different cities.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Affordable Rent</h3>
+                <p>Find houses according to your budget.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>House Details</h3>
+                <p>View house images, rent and location.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Owner Details</h3>
+                <p>Get information about house owners.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: cityrental@gmail.com</p>
+        <p>Phone: 9876543210</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Copyright 2026 City Rental House Finder.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
